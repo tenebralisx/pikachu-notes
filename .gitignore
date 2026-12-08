@@ -1,0 +1,13 @@
+# 依赖与构建产物
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+
+# Obsidian 本地配置（避免把插件和个人窗口状态提交到公开仓库）
+docs/.obsidian/
+docs/.trash/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
