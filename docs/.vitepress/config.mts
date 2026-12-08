@@ -9,7 +9,7 @@ const vitePressOptions = defineConfig({
   lastUpdated: true,
 
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/pikachu.svg' }]
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }]
   ],
 
   markdown: {
@@ -18,7 +18,7 @@ const vitePressOptions = defineConfig({
   },
 
   themeConfig: {
-    logo: '/pikachu.svg',
+    logo: '/logo.svg',
     siteTitle: 'Pikachu',
 
     nav: [
