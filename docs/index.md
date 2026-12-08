@@ -5,6 +5,9 @@ hero:
   name: "Pikachu"
   text: "个人学习笔记与知识库"
   tagline: "Obsidian 本地沉浸写作 · VitePress 极速呈现 · GitHub Pages 自动发布"
+  image:
+    src: /pikachu.svg
+    alt: Pikachu
   actions:
     - theme: brand
       text: 开始阅读笔记

@@ -9,7 +9,7 @@ const vitePressOptions = defineConfig({
   lastUpdated: true,
 
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }]
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/pikachu.svg' }]
   ],
 
   markdown: {
@@ -18,10 +18,12 @@ const vitePressOptions = defineConfig({
   },
 
   themeConfig: {
+    logo: '/pikachu.svg',
     siteTitle: 'Pikachu',
 
     nav: [
       { text: '首页', link: '/' },
+      { text: 'MIT 6.5840', link: '/03-MIT6.5840分布式系统/1.MapReduce论文精讲' },
       { text: '学习笔记', link: '/02-学习笔记/示例笔记' },
       { text: '写作指南', link: '/01-使用指南/Obsidian写作规范' }
     ],
